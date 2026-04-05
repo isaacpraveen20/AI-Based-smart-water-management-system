@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maintenance Console</title>
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body class="theme-dark auth-page stealth-page">
+    <main class="auth-shell">
+      <section class="auth-panel stealth-panel">
+        <div class="brand-block">
+          <p class="eyebrow">Legacy Maintenance Access</p>
+          <h1>Remote Operator Session</h1>
+          <p class="lede">Use authorized maintenance credentials to continue.</p>
+        </div>
+        <form id="login-form" class="auth-form" data-portal="hacker">
+          <label>
+            Username
+            <input name="username" type="text" required />
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" required />
+          </label>
+          <button type="submit" class="primary-btn">Enter Console</button>
+          <p id="login-message" class="form-message"></p>
+        </form>
+      </section>
+    </main>
+    <script src="/assets/js/auth.js"></script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "secure-scada-smart-water-system",
+  "version": "1.0.0",
+  "description": "AI-based secure SCADA smart water system with D3 cyber defense",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed": "node src/scripts/seedUsers.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "chart.js": "^4.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1",
+    "nodemon": "^3.1.14",
+    "socket.io": "^4.7.5"
+  }
+}
